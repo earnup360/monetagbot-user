@@ -80,7 +80,7 @@
             </div>
             <div>
                 <h2 id="header-name" class="font-bold text-sm text-gray-800 flex items-center gap-1">Loading... <i class="fas fa-check-circle text-blue-500 text-[10px]"></i></h2>
-                <p class="text-xs text-green-600 font-bold"><span id="header-balance">0</span> Points</p>
+                <p class="text-xs text-green-600 font-bold">৳ <span id="header-balance">0.00</span></p>
             </div>
         </div>
         <div class="bg-green-50 text-green-600 text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-1.5 border border-green-200">
@@ -95,7 +95,7 @@
         <section id="page-home" class="page-section active">
             <div class="bg-dark-green text-white rounded-3xl p-6 shadow-lg mb-6 relative overflow-hidden">
                 <p class="text-[10px] tracking-wider text-gray-300 mb-1" id="app-title-display">CURRENT PROFIT WALLET</p>
-                <h1 class="text-4xl font-extrabold text-yellow-400 mb-6"><span id="home-balance">0</span> <span class="text-xl">Pts</span></h1>
+                <h1 class="text-4xl font-extrabold text-yellow-400 mb-6">৳ <span id="home-balance">0.00</span></h1>
                 
                 <div class="flex bg-white/10 rounded-xl p-3 backdrop-blur-sm border border-white/10">
                     <div class="flex-1 border-r border-white/20 text-center">
@@ -158,13 +158,13 @@
         <section id="page-earn" class="page-section">
             <div class="bg-dark-green text-white rounded-3xl p-6 shadow-lg mb-4 text-center">
                 <h2 class="text-xl font-bold text-yellow-400 mb-1">ADS REWARD CENTER</h2>
-                <p class="text-xs text-gray-200">Watch short video ads to earn points</p>
+                <p class="text-xs text-gray-200">Watch short video ads to earn TK</p>
             </div>
             <div class="grid grid-cols-2 gap-4 mb-4">
                 <div class="bg-white p-5 rounded-2xl shadow-sm text-center border-b-4 border-green-500">
                     <i class="fa-solid fa-bolt text-green-500 text-2xl mb-2"></i>
-                    <p class="text-[10px] text-gray-400 font-bold mb-1">POINTS/AD</p>
-                    <p class="text-xl font-bold text-gray-800"><span id="earn-reward-amt">--</span> Pts</p>
+                    <p class="text-[10px] text-gray-400 font-bold mb-1">REWARD/AD</p>
+                    <p class="text-xl font-bold text-gray-800">৳ <span id="earn-reward-amt">0.00</span></p>
                 </div>
                 <div class="bg-white p-5 rounded-2xl shadow-sm text-center border-b-4 border-yellow-400">
                     <i class="fa-solid fa-clock-rotate-left text-yellow-500 text-2xl mb-2"></i>
@@ -185,7 +185,7 @@
                     <i class="fa-brands fa-telegram"></i>
                 </div>
                 <h2 class="text-xl font-bold text-yellow-400 mb-1">Bonus Rewards</h2>
-                <p class="text-xs text-gray-200">Join our community channels to earn bonus points.</p>
+                <p class="text-xs text-gray-200">Join our community channels to earn bonus TK.</p>
             </div>
             
             <div id="bonus-list-container" class="flex flex-col gap-3">
@@ -201,7 +201,7 @@
             <div class="bg-dark-green text-white rounded-3xl p-6 shadow-lg mb-4 text-center relative">
                 <i class="fa-solid fa-building-columns text-4xl text-yellow-400 mb-2"></i>
                 <h2 class="text-xl font-bold text-yellow-400">Account Activation</h2>
-                <p class="text-[10px] text-gray-200 mt-1">Activate account or buy points</p>
+                <p class="text-[10px] text-gray-200 mt-1">Activate account and add balance</p>
             </div>
 
             <div class="bg-white p-5 rounded-2xl shadow-sm mb-4">
@@ -240,7 +240,7 @@
             <div class="bg-dark-green text-white rounded-3xl p-6 shadow-lg mb-4 text-center">
                 <i class="fa-solid fa-gift text-5xl text-yellow-400 mb-3 drop-shadow-md"></i>
                 <h2 class="text-2xl font-bold text-yellow-400 mb-1">Refer & Earn</h2>
-                <p class="text-xs text-gray-200">Earn <span id="refer-bonus-amt" class="font-bold text-yellow-400">0</span> Pts for each friend!</p>
+                <p class="text-xs text-gray-200">Earn ৳ <span id="refer-bonus-amt" class="font-bold text-yellow-400">0.00</span> for each friend!</p>
             </div>
             <div class="grid grid-cols-2 gap-4 mb-4">
                 <div class="bg-white py-5 px-2 rounded-2xl shadow-sm text-center border-b-4 border-green-500">
@@ -248,7 +248,7 @@
                     <p class="text-[10px] text-gray-500 font-bold mt-1">TOTAL NETWORK</p>
                 </div>
                 <div class="bg-white py-5 px-2 rounded-2xl shadow-sm text-center border-b-4 border-yellow-400">
-                    <p class="text-2xl font-bold text-gray-800" id="refer-earned-total">0</p>
+                    <p class="text-2xl font-bold text-gray-800">৳ <span id="refer-earned-total">0.00</span></p>
                     <p class="text-[10px] text-gray-500 font-bold mt-1">TOTAL EARNED</p>
                 </div>
             </div>
@@ -278,19 +278,19 @@
             <div id="withdraw-active-screen">
                 <div class="bg-dark-green text-white rounded-3xl p-6 shadow-lg mb-4 text-center relative">
                     <p class="text-[10px] tracking-wider text-gray-300 mb-2">WITHDRAWABLE BALANCE</p>
-                    <h1 class="text-4xl font-extrabold text-yellow-400 mb-2"><span id="wallet-balance-big">0</span> Pts</h1>
+                    <h1 class="text-4xl font-extrabold text-yellow-400 mb-2">৳ <span id="wallet-balance-big">0.00</span></h1>
                 </div>
                 
                 <div class="bg-[#fff9e6] border border-[#fde68a] p-4 rounded-2xl mb-5 flex gap-3 text-yellow-700 text-xs font-medium leading-relaxed shadow-sm">
                     <i class="fa-solid fa-circle-info mt-0.5 text-yellow-500 text-sm"></i>
-                    <p id="withdraw-notice">Minimum withdrawal is <span id="withdraw-min-pts">0</span> Points.</p>
+                    <p id="withdraw-notice">Minimum withdrawal is <span id="withdraw-min-pts">0.00</span> TK.</p>
                 </div>
 
                 <div class="bg-white p-5 rounded-2xl shadow-sm mb-4">
-                    <label class="text-[10px] font-bold text-gray-500 mb-2 block tracking-wide">WITHDRAW POINTS</label>
+                    <label class="text-[10px] font-bold text-gray-500 mb-2 block tracking-wide">WITHDRAW AMOUNT</label>
                     <div class="flex items-center bg-gray-50 rounded-xl p-3.5 border border-gray-100 mb-4 focus-within:border-green-500 transition">
                         <i class="fa-solid fa-coins text-yellow-500 mr-3"></i>
-                        <input type="number" id="withdrawAmountInput" placeholder="Enter points" class="bg-transparent flex-1 outline-none font-bold text-gray-800 text-sm">
+                        <input type="number" id="withdrawAmountInput" placeholder="Enter amount (TK)" class="bg-transparent flex-1 outline-none font-bold text-gray-800 text-sm">
                     </div>
 
                     <label class="text-[10px] font-bold text-gray-500 mb-2 block tracking-wide">PAYMENT METHOD</label>
@@ -330,7 +330,7 @@
             <div class="grid grid-cols-2 gap-4 mb-5">
                 <div class="bg-white py-4 px-3 rounded-2xl shadow-sm border-b-4 border-green-500 flex flex-col gap-1">
                     <p class="text-[10px] text-gray-400 font-bold">CURRENT BALANCE</p>
-                    <p class="text-lg font-bold text-green-600"><span id="profile-main-bal">0</span> Pts</p>
+                    <p class="text-lg font-bold text-green-600">৳ <span id="profile-main-bal">0.00</span></p>
                 </div>
                 <div class="bg-white py-4 px-3 rounded-2xl shadow-sm border-b-4 border-gray-800 flex flex-col gap-1">
                     <p class="text-[10px] text-gray-400 font-bold">TOTAL ADS WATCHED</p>
@@ -381,14 +381,14 @@
     <script>
         // 1. Firebase Configuration
         const firebaseConfig = {
-  apiKey: "AIzaSyCdalQEUuxHGb8258dXDIDQ8U503vHNKhA",
-  authDomain: "monetagbot22.firebaseapp.com",
-  databaseURL: "https://monetagbot22-default-rtdb.firebaseio.com",
-  projectId: "monetagbot22",
-  storageBucket: "monetagbot22.firebasestorage.app",
-  messagingSenderId: "105315208537",
-  appId: "1:105315208537:web:365efc870e8af7ea455048"
-};
+            apiKey: "AIzaSyCdalQEUuxHGb8258dXDIDQ8U503vHNKhA",
+            authDomain: "monetagbot22.firebaseapp.com",
+            databaseURL: "https://monetagbot22-default-rtdb.firebaseio.com",
+            projectId: "monetagbot22",
+            storageBucket: "monetagbot22.firebasestorage.app",
+            messagingSenderId: "105315208537",
+            appId: "1:105315208537:web:365efc870e8af7ea455048"
+        };
         firebase.initializeApp(firebaseConfig);
         const database = firebase.database();
 
@@ -396,11 +396,11 @@
         let settings = {
             appName: "Task Networks",
             adsPerDayLimit: 1000,
-            pointsPerAd: 100,
-            minWithdrawPoints: 1000,
+            pointsPerAd: 0.5, // Now defaults to TK format (e.g., 0.5 TK)
+            minWithdrawPoints: 10, // Minimum TK
             minReferralsRequired: 5,
-            refBonusReferrer: 300,
-            refBonusReferee: 100,
+            refBonusReferrer: 2.5, // TK
+            refBonusReferee: 1, // TK
             officialChannel: "https://t.me/+blEJMKPpQ2phN2M1",
             supportGroup: "https://t.me/earning36p",
             monetagId: "10052375", 
@@ -497,7 +497,7 @@
                 name: tgUser.first_name || "Guest User",
                 telegramId: userId,
                 photoUrl: tgUser.photo_url || 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png',
-                points: 0,
+                points: 0, // Using DB key 'points' to store TK balance for compatibility
                 adsWatchedToday: 0,
                 totalAdsWatchedLifetime: 0,
                 lastAdWatchDate: new Date().toLocaleDateString(),
@@ -533,12 +533,12 @@
             document.getElementById('header-avatar').src = currentUser.photoUrl;
             document.getElementById('profile-avatar').src = currentUser.photoUrl;
 
-            // Balances & Points
-            const pts = currentUser.points || 0;
-            document.getElementById('header-balance').innerText = pts;
-            document.getElementById('home-balance').innerText = pts;
-            document.getElementById('wallet-balance-big').innerText = pts;
-            document.getElementById('profile-main-bal').innerText = pts;
+            // Balances & TK Formatting
+            const tkBalance = parseFloat(currentUser.points || 0).toFixed(2);
+            document.getElementById('header-balance').innerText = tkBalance;
+            document.getElementById('home-balance').innerText = tkBalance;
+            document.getElementById('wallet-balance-big').innerText = tkBalance;
+            document.getElementById('profile-main-bal').innerText = tkBalance;
 
             // Home / Profile Stats
             const refCount = currentUser.referredUsers ? currentUser.referredUsers.length : 0;
@@ -554,19 +554,20 @@
             document.getElementById('earn-viewed-today').innerText = currentUser.adsWatchedToday || 0;
             document.getElementById('earn-limit-today').innerText = settings.adsPerDayLimit;
             document.getElementById('earn-ads-left').innerText = Math.max(0, settings.adsPerDayLimit - (currentUser.adsWatchedToday || 0));
-            document.getElementById('earn-reward-amt').innerText = settings.pointsPerAd;
+            document.getElementById('earn-reward-amt').innerText = parseFloat(settings.pointsPerAd || 0).toFixed(2);
 
             let progress = ((currentUser.adsWatchedToday || 0) / settings.adsPerDayLimit) * 100;
             document.getElementById('mission-bar').style.width = `${Math.min(progress, 100)}%`;
 
             // Referral
+            const refBonus = parseFloat(settings.refBonusReferrer || 0);
             document.getElementById('referral-link').value = `${settings.referralBotLink}?start=${currentUser.referralCode}`;
-            document.getElementById('refer-bonus-amt').innerText = settings.refBonusReferrer;
+            document.getElementById('refer-bonus-amt').innerText = refBonus.toFixed(2);
             document.getElementById('refer-total').innerText = refCount;
-            document.getElementById('refer-earned-total').innerText = refCount * settings.refBonusReferrer;
+            document.getElementById('refer-earned-total').innerText = (refCount * refBonus).toFixed(2);
 
             // Withdraw / Activated Check
-            document.getElementById('withdraw-min-pts').innerText = settings.minWithdrawPoints;
+            document.getElementById('withdraw-min-pts').innerText = parseFloat(settings.minWithdrawPoints || 0).toFixed(2);
             if(!currentUser.isActivated) {
                 document.getElementById('withdraw-active-screen').style.display = 'none';
                 document.getElementById('withdraw-lock-screen').style.display = 'block';
@@ -602,13 +603,14 @@
                     ? `<span class="bg-gray-200 text-gray-500 text-[10px] font-bold px-4 py-1.5 rounded">CLAIMED</span>`
                     : `<button onclick="handleBonusClick(event, '${item.id}', ${item.reward}, '${item.link}')" class="bg-[#0088cc] text-white text-[10px] font-bold px-4 py-1.5 rounded w-16 shadow-sm active:scale-95">JOIN</button>`;
                 
+                const tkReward = parseFloat(item.reward || 0).toFixed(2);
                 html += `
                 <div class="bg-white p-4 rounded-2xl shadow-sm flex items-center justify-between mb-3">
                     <div class="flex items-center gap-3">
                         <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-lg"><i class="${item.icon || 'fas fa-link'}"></i></div>
                         <div>
                             <p class="font-bold text-sm text-gray-800">${item.name}</p>
-                            <p class="text-[10px] font-bold text-yellow-500 mt-0.5">+${item.reward} Points</p>
+                            <p class="text-[10px] font-bold text-yellow-500 mt-0.5">+৳ ${tkReward}</p>
                         </div>
                     </div>
                     ${btnHTML}
@@ -628,9 +630,9 @@
             setTimeout(() => {
                 if (!currentUser.claimedBonuses) currentUser.claimedBonuses = [];
                 currentUser.claimedBonuses.push(id);
-                currentUser.points += reward;
+                currentUser.points += parseFloat(reward || 0);
                 saveUserState();
-                showToast("Bonus points added!");
+                showToast(`Bonus ৳${parseFloat(reward).toFixed(2)} added!`);
                 renderBonusList(); // update ui
             }, 5000);
         }
@@ -676,11 +678,12 @@
         function closeAdModalAndReward() {
             document.getElementById('ad-overlay').style.display = 'none';
             if (adWatchedSuccessfully) {
-                currentUser.points += settings.pointsPerAd;
+                const reward = parseFloat(settings.pointsPerAd || 0);
+                currentUser.points += reward;
                 currentUser.adsWatchedToday++;
                 currentUser.totalAdsWatchedLifetime++;
                 saveUserState();
-                showToast(`+${settings.pointsPerAd} Points earned!`);
+                showToast(`+৳${reward.toFixed(2)} earned!`);
             }
         }
 
@@ -708,7 +711,7 @@
 
         function submitDepositRequest() {
             const select = document.getElementById('depositMethodSelect');
-            const amount = parseInt(document.getElementById('depositAmountInput').value);
+            const amount = parseFloat(document.getElementById('depositAmountInput').value);
             const sender = document.getElementById('depositSenderInput').value.trim();
             const trx = document.getElementById('depositTrxInput').value.trim();
 
@@ -720,7 +723,7 @@
             }
 
             const m = depMethods[idx];
-            if (amount < (m.minAmount || 0)) {
+            if (amount < parseFloat(m.minAmount || 0)) {
                 return showToast(`Minimum deposit is ${m.minAmount} TK.`);
             }
 
@@ -736,23 +739,23 @@
             };
 
             database.ref('deposits').push(request).then(() => {
-                showToast("Request sent! Points will be added upon approval.");
+                showToast("Request sent! TK will be added upon approval.");
                 switchTab('home');
             });
         }
 
         // ================= WITHDRAW LOGIC =================
         function handleSubmitWithdrawal() {
-            const amount = parseInt(document.getElementById('withdrawAmountInput').value);
+            const amount = parseFloat(document.getElementById('withdrawAmountInput').value);
             const method = document.getElementById('withdrawMethodSelect').value;
             const account = document.getElementById('withdrawAccountInput').value.trim();
             
-            const minPts = settings.minWithdrawPoints || 0;
+            const minPts = parseFloat(settings.minWithdrawPoints || 0);
 
             if (isNaN(amount) || amount < minPts) {
-                return showToast(`Minimum withdraw is ${minPts} Points.`);
+                return showToast(`Minimum withdraw is ${minPts.toFixed(2)} TK.`);
             }
-            if (amount > currentUser.points) {
+            if (amount > parseFloat(currentUser.points || 0)) {
                 return showToast("Insufficient balance.");
             }
             if (!method || !account) {
@@ -790,13 +793,13 @@
                         const referrerData = snapshot.val()[referrerId];
 
                         currentUser.referredBy = refCodeFromUrl;
-                        currentUser.points += (settings.refBonusReferee || 100);
+                        currentUser.points += parseFloat(settings.refBonusReferee || 0);
 
                         const updatedReferredUsers = referrerData.referredUsers || [];
                         updatedReferredUsers.push(userId);
 
                         database.ref('users/' + referrerId).update({
-                            points: referrerData.points + (settings.refBonusReferrer || 300),
+                            points: parseFloat(referrerData.points || 0) + parseFloat(settings.refBonusReferrer || 0),
                             referredUsers: updatedReferredUsers
                         });
 
@@ -812,7 +815,6 @@
             document.querySelectorAll('.page-section').forEach(p => p.classList.remove('active'));
             document.getElementById('page-' + tabId).classList.add('active');
             
-            // Bottom Nav update (Deposit is not in bottom nav, handle gracefully)
             document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
             const navItem = document.querySelector(`.nav-item[data-tab="${tabId}"]`);
             if(navItem) navItem.classList.add('active');
@@ -829,7 +831,7 @@
 
         function shareReferralLink() {
             const link = document.getElementById('referral-link').value;
-            const text = `Join Task Networks and earn points!`;
+            const text = `Join Task Networks and start earning cash!`;
             if (window.Telegram && window.Telegram.WebApp) {
                 window.Telegram.WebApp.openTelegramLink(`https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent(text)}`);
             }
